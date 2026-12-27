@@ -1,0 +1,30 @@
+{
+  "name": "pixel-dsl",
+  "version": "0.1.0",
+  "description": "Art-Driven Development framework: deterministic Fluent API DSL compiled into Pixel Art Functions over TUI",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "demo": "node --no-warnings=ExperimentalWarning src/examples/jornada-cron.ts",
+    "demo:cuarto": "node --no-warnings=ExperimentalWarning src/examples/jornada-cron.ts --size=cuarto",
+    "demo:mediano": "node --no-warnings=ExperimentalWarning src/examples/jornada-cron.ts --size=mediano",
+    "demo:inline": "node --no-warnings=ExperimentalWarning src/examples/jornada-cron.ts --size=cuarto --inline",
+    "demo:cli": "node --no-warnings=ExperimentalWarning src/examples/jornada-cron.ts --once",
+    "demo:semana": "node --no-warnings=ExperimentalWarning src/examples/semana-cron.ts",
+    "demo:semana:inline": "node --no-warnings=ExperimentalWarning src/examples/semana-cron.ts --size=cuarto --inline",
+    "demo:semana:cli": "node --no-warnings=ExperimentalWarning src/examples/semana-cron.ts --once",
+    "test": "node --no-warnings=ExperimentalWarning --test \"src/__tests__/*.test.ts\"",
+    "test:watch": "node --no-warnings=ExperimentalWarning --test --watch \"src/__tests__/*.test.ts\"",
+    "test:types": "tsc --noEmit",
+    "check": "npm run test:types && npm test"
+  },
+  "dependencies": {
+    "tui": "^0.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
