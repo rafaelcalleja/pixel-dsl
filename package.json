@@ -2,6 +2,15 @@
   "name": "pixel-dsl",
   "version": "0.1.0",
   "description": "Art-Driven Development framework: deterministic Fluent API DSL compiled into Pixel Art Functions over TUI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rafaelcalleja/pixel-dsl.git"
+  },
+  "homepage": "https://github.com/rafaelcalleja/pixel-dsl#readme",
+  "bugs": {
+    "url": "https://github.com/rafaelcalleja/pixel-dsl/issues"
+  },
   "type": "module",
   "exports": {
     ".": "./src/index.ts"
