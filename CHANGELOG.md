@@ -1,3 +1,13 @@
+## 1.0.0 (2026-12-27)
+
+### Features
+
+* **export:** add pluggable multi-target export layer and semantic-release CI ([ce1a7a1](https://github.com/rafaelcalleja/pixel-dsl/commit/ce1a7a157667f249ddaf5c432fddfb12621b432f))
+
+### Bug Fixes
+
+* **export:** avoid GCC 14 -Wrestrict warning in generated C99 code ([efbba58](https://github.com/rafaelcalleja/pixel-dsl/commit/efbba584e65d37f490ee3ca20a42a5e30168f7b9))
+
 # Changelog
 
 Todos los cambios relevantes de **pixel-dsl** se documentan en este archivo.

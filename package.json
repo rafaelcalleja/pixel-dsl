@@ -1,6 +1,6 @@
 {
   "name": "pixel-dsl",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Art-Driven Development framework: deterministic Fluent API DSL compiled into Pixel Art Functions over TUI",
   "license": "MIT",
   "repository": {
