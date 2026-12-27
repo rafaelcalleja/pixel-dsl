@@ -13,7 +13,11 @@ export type IssueCode =
   | "EMPTY_GROUP"
   | "DUPLICATE_GROUP_DAY"
   | "IMPOSSIBLE_GROUP"
-  | "UNKNOWN_ARTIFACT";
+  | "UNKNOWN_ARTIFACT"
+  | "UNKNOWN_EXPORTER"
+  | "INVALID_EXPORTER"
+  | "INVALID_IR"
+  | "UNSUPPORTED_EXPORT_FEATURE";
 
 export interface IssueTemplateContext {
   readonly min?: number | string;
@@ -58,4 +62,12 @@ export const esLocale: Readonly<
     `Regla de grupo imposible de satisfacer: se piden ${String(ctx.min)} valores distintos pero la plantilla solo ofrece ${String(ctx.max)}.`,
   UNKNOWN_ARTIFACT: (ctx) =>
     `Artefacto pixel art desconocido: "${String(ctx.value)}".`,
+  UNKNOWN_EXPORTER: (ctx) =>
+    `Estrategia de exportación desconocida: "${String(ctx.value)}".`,
+  INVALID_EXPORTER: (ctx) =>
+    `Exportador inválido en "${String(ctx.field)}": ${String(ctx.value)}.`,
+  INVALID_IR: (ctx) =>
+    `Documento IR inválido: ${String(ctx.value)}.`,
+  UNSUPPORTED_EXPORT_FEATURE: (ctx) =>
+    `Característica no soportada por el exportador "${String(ctx.field)}": ${String(ctx.value)}.`,
 });

@@ -24,8 +24,9 @@
     "demo:semana": "node --no-warnings=ExperimentalWarning src/examples/semana-cron.ts",
     "demo:semana:inline": "node --no-warnings=ExperimentalWarning src/examples/semana-cron.ts --size=cuarto --inline",
     "demo:semana:cli": "node --no-warnings=ExperimentalWarning src/examples/semana-cron.ts --once",
-    "test": "node --no-warnings=ExperimentalWarning --test \"src/__tests__/*.test.ts\"",
-    "test:watch": "node --no-warnings=ExperimentalWarning --test --watch \"src/__tests__/*.test.ts\"",
+    "export:semana": "node --no-warnings=ExperimentalWarning src/examples/exportar-semana.ts",
+    "test": "node --no-warnings=ExperimentalWarning --test \"src/__tests__/**/*.test.ts\"",
+    "test:watch": "node --no-warnings=ExperimentalWarning --test --watch \"src/__tests__/**/*.test.ts\"",
     "test:types": "tsc --noEmit",
     "check": "npm run test:types && npm test"
   },
